@@ -13,5 +13,5 @@
 * Replace `build` folder in `../modules/lib/modules/3.18.21-custom/` with the whole kernel source
 * Symlink `source` to build with relative path
 
-# Wallaby
+## Wallaby
 * `cd /lib/modules/3.18.21-custom/build && make scripts` on Wallaby if you want to compile kernel modules
